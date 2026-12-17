@@ -1,0 +1,48 @@
+{
+  "name": "hasproxy-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) server for parsing proxies, building geo/sticky credentials, generating & auditing antidetect browser profiles, IP/ASN lookup, and proxy bandwidth cost estimation.",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "bin": {
+    "hasproxy-mcp": "bin/hasproxy-mcp.mjs"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "smithery.yaml",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node bin/hasproxy-mcp.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "proxy",
+    "socks5",
+    "residential-proxy",
+    "playwright",
+    "antidetect",
+    "web-scraping",
+    "claude-desktop",
+    "cursor"
+  ],
+  "author": "Volt Yazilim <support@hasproxy.com> (https://hasproxy.com)",
+  "license": "MIT",
+  "homepage": "https://hasproxy.com/en/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voltYazilim/hasproxy-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/voltYazilim/hasproxy-mcp/issues"
+  }
+}

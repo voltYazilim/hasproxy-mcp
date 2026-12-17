@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.hasproxy/hasproxy-mcp",
+  "description": "Zero-dependency MCP server for proxy parsing, geo/sticky credential generation, antidetect profile auditing, IP/ASN lookup, and bandwidth cost calculation.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/voltYazilim/hasproxy-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "hasproxy-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
