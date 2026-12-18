@@ -51,3 +51,12 @@ Add to your MCP config (`claude_desktop_config.json`, `.cursor/mcp.json`, or `mc
 - Companion packages: [`proxy-string-kit`](https://www.npmjs.com/package/proxy-string-kit) (npm & [PyPI](https://pypi.org/project/proxy-string-kit/)) · [`antidetect-proxy-manager`](https://www.npmjs.com/package/antidetect-proxy-manager) (npm) · [`socks5-udp-checker`](https://pypi.org/project/socks5-udp-checker/) (PyPI) · [Chrome/Firefox Proxy Switcher](https://github.com/voltYazilim/hasproxy-browser-extension)
 
 Maintained by [Volt Yazilim](https://github.com/voltYazilim) / [HasProxy](https://hasproxy.com).
+
+## Try Online on Glama MCP Directory & Inspector
+
+[![hasproxy-mcp MCP server](https://glama.ai/mcp/servers/voltYazilim/hasproxy-mcp/badges/card.svg)](https://glama.ai/mcp/servers/voltYazilim/hasproxy-mcp)
+
+View the verified listing on [Glama MCP Servers](https://glama.ai/mcp/servers/voltYazilim/hasproxy-mcp) to:
+
+- browse all 6 proxy diagnostic tools and inspect the live quality score
+- test `hasproxy-mcp` directly in your browser using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
