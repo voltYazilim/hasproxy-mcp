@@ -1,6 +1,6 @@
 {
   "name": "hasproxy-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency Model Context Protocol (MCP) server for parsing proxies, building geo/sticky credentials, generating & auditing antidetect browser profiles, IP/ASN lookup, and proxy bandwidth cost estimation.",
   "type": "module",
   "main": "./src/server.mjs",
@@ -44,5 +44,6 @@
   },
   "bugs": {
     "url": "https://github.com/voltYazilim/hasproxy-mcp/issues"
-  }
+  },
+  "mcpName": "io.github.voltYazilim/hasproxy-mcp"
 }

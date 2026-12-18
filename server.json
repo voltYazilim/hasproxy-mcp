@@ -1,17 +1,20 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "com.hasproxy/hasproxy-mcp",
-  "description": "Zero-dependency MCP server for proxy parsing, geo/sticky credential generation, antidetect profile auditing, IP/ASN lookup, and bandwidth cost calculation.",
-  "version": "1.0.0",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.voltYazilim/hasproxy-mcp",
+  "title": "HasProxy MCP",
+  "description": "Zero-dep proxy string parser, geo/sticky builder, SOCKS5 UDP lookup & IP/ASN diagnostic MCP server.",
+  "websiteUrl": "https://hasproxy.com/en/docs",
   "repository": {
     "url": "https://github.com/voltYazilim/hasproxy-mcp",
     "source": "github"
   },
+  "version": "1.0.1",
   "packages": [
     {
-      "registry_type": "npm",
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "hasproxy-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       }
